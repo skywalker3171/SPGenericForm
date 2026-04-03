@@ -175,12 +175,12 @@ SPGenericForm_Mac/
 │   │   ├── FormParserService.ts     # Parse Lightning Forms JSON
 │   │   └── FormSubmissionService.ts # Submit to SharePoint
 │   └── webparts/
-│       └── lightningFormViewer/
+│       └── genericFormViewer/
 │           ├── components/          # React components
-│           │   ├── LightningFormViewer/  # Main form component
+│           │   ├── GenericFormViewer/  # Main form component
 │           │   ├── FieldRenderer/        # Field type renderer
 │           │   └── Types/                # TypeScript interfaces
-│           └── LightningFormViewerWebPart.ts  # Web part definition
+│           └── GenericFormViewerWebPart.ts  # Web part definition
 ├── config/                          # SPFx configuration
 ├── example-form.json               # Sample form JSON
 └── PROJECT_STRUCTURE.md            # Detailed documentation
