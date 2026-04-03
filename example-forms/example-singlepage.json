@@ -1,0 +1,55 @@
+{
+    "id": "contact-form",
+    "title": "Contact Information Form",
+    "description": "Please provide your contact details",
+    "pages": [
+      {
+        "id": "page-1",
+        "title": "Personal Information",
+        "sections": [
+          {
+            "id": "section-1",
+            "title": "Basic Details",
+            "columns": 2,
+            "fields": [
+              {
+                "id": "Title",
+                "type": "text",
+                "label": "First Name",
+                "required": true,
+                "placeholder": "Enter first name"
+              },
+              {
+                "id": "Color",
+                "type": "text",
+                "label": "Last Name",
+                "required": true,
+                "placeholder": "Enter last name"
+              }
+            ]
+          },
+          {
+            "id": "section-2",
+            "title": "Preferences",
+            "columns": 1,
+            "fields": [
+              {
+                "id": "Description",
+                "type": "multiline",
+                "label": "Description",
+                "required": false,
+                "placeholder": "Any additional information..."
+              },
+              {
+                "id": "Power",
+                "type": "text",
+                "label": "Power",
+                "required": false,
+                "placeholder": "What make you as a hero special..."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }

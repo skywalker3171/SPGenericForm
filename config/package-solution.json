@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "sp-generic-form-3-client-side-solution",
+    "id": "f9cec215-5bd8-4ad7-9f47-920d6b04dd6e",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "sp-generic-form3 description"
+      },
+      "longDescription": {
+        "default": "sp-generic-form3 description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "sp-generic-form-3 Feature",
+        "description": "The feature that activates elements of the sp-generic-form-3 solution.",
+        "id": "ef99b5e9-9a44-463d-9fc6-3ed316037e93",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/sp-generic-form-3.sppkg"
+  }
+}

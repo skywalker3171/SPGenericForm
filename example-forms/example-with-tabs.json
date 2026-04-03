@@ -1,0 +1,249 @@
+{
+  "formId": "example-tabs-form",
+  "formTitle": "Employee Information Form",
+  "targetListName": "EmployeeInformation",
+  "pages": [
+    {
+      "id": "page-1",
+      "title": "Employee Registration",
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Basic Information",
+          "columns": 2,
+          "fields": [
+            {
+              "id": "field-1",
+              "label": "First Name",
+              "apiName": "FirstName",
+              "type": "text",
+              "required": true,
+              "placeholder": "Enter first name"
+            },
+            {
+              "id": "field-2",
+              "label": "Last Name",
+              "apiName": "LastName",
+              "type": "text",
+              "required": true,
+              "placeholder": "Enter last name"
+            },
+            {
+              "id": "field-3",
+              "label": "Employee ID",
+              "apiName": "EmployeeId",
+              "type": "text",
+              "required": true,
+              "placeholder": "e.g., EMP12345"
+            },
+            {
+              "id": "field-4",
+              "label": "Start Date",
+              "apiName": "StartDate",
+              "type": "date",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "tabs": [
+        {
+          "id": "tab-1",
+          "title": "Personal Details",
+          "sections": [
+            {
+              "id": "tab1-section-1",
+              "title": "Contact Information",
+              "columns": 1,
+              "fields": [
+                {
+                  "id": "tab1-field-1",
+                  "label": "Street Address",
+                  "apiName": "StreetAddress",
+                  "type": "text",
+                  "required": false,
+                  "placeholder": "Enter street address"
+                },
+                {
+                  "id": "tab1-field-2",
+                  "label": "City",
+                  "apiName": "City",
+                  "type": "text",
+                  "required": false,
+                  "placeholder": "Enter city"
+                },
+                {
+                  "id": "tab1-field-3",
+                  "label": "State/Province",
+                  "apiName": "StateProvince",
+                  "type": "text",
+                  "required": false,
+                  "placeholder": "Enter state or province"
+                },
+                {
+                  "id": "tab1-field-4",
+                  "label": "Postal Code",
+                  "apiName": "PostalCode",
+                  "type": "text",
+                  "required": false,
+                  "placeholder": "Enter postal code"
+                },
+                {
+                  "id": "tab1-field-5",
+                  "label": "Phone Number",
+                  "apiName": "PhoneNumber",
+                  "type": "phone",
+                  "required": true,
+                  "placeholder": "(555) 123-4567"
+                },
+                {
+                  "id": "tab1-field-6",
+                  "label": "Email Address",
+                  "apiName": "EmailAddress",
+                  "type": "email",
+                  "required": true,
+                  "placeholder": "employee@company.com"
+                },
+                {
+                  "id": "tab1-field-7",
+                  "label": "Emergency Contact Name",
+                  "apiName": "EmergencyContactName",
+                  "type": "text",
+                  "required": false,
+                  "placeholder": "Enter emergency contact name"
+                },
+                {
+                  "id": "tab1-field-8",
+                  "label": "Emergency Contact Phone",
+                  "apiName": "EmergencyContactPhone",
+                  "type": "phone",
+                  "required": false,
+                  "placeholder": "(555) 987-6543"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tab-2",
+          "title": "Employment Info",
+          "sections": [
+            {
+              "id": "tab2-section-1",
+              "title": "Work Details",
+              "columns": 2,
+              "fields": [
+                {
+                  "id": "tab2-field-1",
+                  "label": "Company",
+                  "apiName": "Company",
+                  "type": "text",
+                  "required": true,
+                  "placeholder": "Enter company name"
+                },
+                {
+                  "id": "tab2-field-2",
+                  "label": "Department",
+                  "apiName": "Department",
+                  "type": "choice",
+                  "required": true,
+                  "options": [
+                    "Engineering",
+                    "Sales",
+                    "Marketing",
+                    "Human Resources",
+                    "Finance",
+                    "Operations",
+                    "IT",
+                    "Customer Support"
+                  ]
+                },
+                {
+                  "id": "tab2-field-3",
+                  "label": "Job Title",
+                  "apiName": "JobTitle",
+                  "type": "text",
+                  "required": true,
+                  "placeholder": "Enter job title"
+                },
+                {
+                  "id": "tab2-field-4",
+                  "label": "Employment Type",
+                  "apiName": "EmploymentType",
+                  "type": "choice",
+                  "required": true,
+                  "options": [
+                    "Full-Time",
+                    "Part-Time",
+                    "Contract",
+                    "Temporary",
+                    "Intern"
+                  ]
+                },
+                {
+                  "id": "tab2-field-5",
+                  "label": "Office Location",
+                  "apiName": "OfficeLocation",
+                  "type": "choice",
+                  "required": false,
+                  "options": [
+                    "Headquarters - New York",
+                    "West Coast - San Francisco",
+                    "Midwest - Chicago",
+                    "South - Austin",
+                    "Remote"
+                  ]
+                },
+                {
+                  "id": "tab2-field-6",
+                  "label": "Manager",
+                  "apiName": "Manager",
+                  "type": "people",
+                  "required": false,
+                  "placeholder": "Select manager"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tab-3",
+          "title": "Additional Notes",
+          "sections": [
+            {
+              "id": "tab3-section-1",
+              "title": "Comments",
+              "columns": 1,
+              "fields": [
+                {
+                  "id": "tab3-field-1",
+                  "label": "Special Requirements",
+                  "apiName": "SpecialRequirements",
+                  "type": "multiline",
+                  "required": false,
+                  "placeholder": "Enter any special requirements or accommodations needed"
+                },
+                {
+                  "id": "tab3-field-2",
+                  "label": "Skills and Certifications",
+                  "apiName": "SkillsCertifications",
+                  "type": "multiline",
+                  "required": false,
+                  "placeholder": "List relevant skills, certifications, or qualifications"
+                },
+                {
+                  "id": "tab3-field-3",
+                  "label": "Additional Comments",
+                  "apiName": "AdditionalComments",
+                  "type": "multiline",
+                  "required": false,
+                  "placeholder": "Any other information you'd like to provide"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

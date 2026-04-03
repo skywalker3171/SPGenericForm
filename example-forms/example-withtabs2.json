@@ -1,0 +1,163 @@
+{
+  "formId": "example-tabs-form",
+  "formTitle": "Employee Information Form",
+  "targetListName": "EmployeeInformation",
+  "pages": [
+    {
+      "id": "page-1",
+      "title": "Employee Registration",
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Basic Information",
+          "columns": 2,
+          "fields": [
+            {
+              "id": "FirstName",
+              "label": "First Name",
+              "apiName": "FirstName",
+              "type": "text",
+              "required": true,
+              "placeholder": "Enter first name"
+            },
+            {
+              "id": "LastName",
+              "label": "Last Name",
+              "apiName": "LastName",
+              "type": "text",
+              "required": true,
+              "placeholder": "Enter last name"
+            },
+            {
+              "id": "EmployeeID",
+              "label": "Employee ID",
+              "apiName": "EmployeeID",
+              "type": "text",
+              "required": true,
+              "placeholder": "e.g., EMP12345"
+            },
+            {
+              "id": "StartDate",
+              "label": "Start Date",
+              "apiName": "StartDate",
+              "type": "date",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "tabs": [
+        {
+          "id": "tab-1",
+          "title": "Personal Details",
+          "sections": [
+            {
+              "id": "tab1-section-1",
+              "title": "Contact Information",
+              "columns": 1,
+              "fields": [
+                
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tab-2",
+          "title": "Employment Info",
+          "sections": [
+            {
+              "id": "tab2-section-1",
+              "title": "Work Details",
+              "columns": 2,
+              "fields": [
+                {
+                  "id": "Company",
+                  "label": "Company",
+                  "apiName": "Company",
+                  "type": "text",
+                  "required": true,
+                  "placeholder": "Enter company name"
+                },
+                {
+                  "id": "Department",
+                  "label": "Department",
+                  "apiName": "Department",
+                  "type": "choice",
+                  "required": true,
+                  "options": [
+                    "Engineering",
+                    "Sales",
+                    "Marketing",
+                    "Human Resources",
+                    "Finance",
+                    "Operations",
+                    "IT",
+                    "Customer Support"
+                  ]
+                },
+                {
+                  "id": "JobTitle",
+                  "label": "Job Title",
+                  "apiName": "JobTitle",
+                  "type": "text",
+                  "required": true,
+                  "placeholder": "Enter job title"
+                },
+                {
+                  "id": "EmploymentType",
+                  "label": "Employment Type",
+                  "apiName": "EmploymentType",
+                  "type": "choice",
+                  "required": true,
+                  "options": [
+                    "Full-Time",
+                    "Part-Time",
+                    "Contract",
+                    "Temporary",
+                    "Intern"
+                  ]
+                },
+                {
+                  "id": "OfficeLocation",
+                  "label": "Office Location",
+                  "apiName": "OfficeLocation",
+                  "type": "choice",
+                  "required": false,
+                  "options": [
+                    "Headquarters - New York",
+                    "West Coast - San Francisco",
+                    "Midwest - Chicago",
+                    "South - Austin",
+                    "Remote"
+                  ]
+                },
+                {
+                  "id": "Manager",
+                  "label": "Manager",
+                  "apiName": "Manager",
+                  "type": "people",
+                  "required": false,
+                  "placeholder": "Select manager"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tab-3",
+          "title": "Additional Notes",
+          "sections": [
+            {
+              "id": "tab3-section-1",
+              "title": "Comments",
+              "columns": 1,
+              "fields": [
+                
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

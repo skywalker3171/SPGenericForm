@@ -1,0 +1,150 @@
+{
+  "formId": "example-tabs-form",
+  "formTitle": "Employee Information Form",
+  "targetListName": "EmployeeInformation",
+  "pages": [
+    {
+      "id": "page-1",
+      "title": "Laboratoire - TEST",
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "",
+          "columns": 2,
+          "fields": [
+            {
+              "id": "AnneeFinanciere",
+              "label": "Année financière",
+              "apiName": "AnneeFinanciere",
+              "type": "text",
+              "required": true,
+              "placeholder": "Année financière"
+            },
+            {
+              "id": "NoResolution",
+              "label": "Numéro de résolution",
+              "apiName": "NoResolution",
+              "type": "text",
+              "required": true,
+              "placeholder": "e.g., EMP12345"
+            },
+            {
+              "id": "Statut_x0020_de_x0020_la_x0020_d",
+              "label": "Statut de la demande",
+              "apiName": "Statut_x0020_de_x0020_la_x0020_d",
+              "type": "choice",
+              "required": true,
+              "options": [
+                    "Nouvelle demande",
+                    "Reçue",
+                    "En traitement",
+                    "Acceptée",
+                    "Annulée"
+                  ]
+            },
+            {
+              "id": "DateReunionCA",
+              "label": "Date de la réunion du CA",
+              "apiName": "DateReunionCA",
+              "type": "date",
+              "required": true
+            },
+            {
+              "id": "TauxHoraire",
+              "label": "Taux horaire des services",
+              "apiName": "TauxHoraire",
+              "type": "number",
+              "required": true
+            },
+            {
+              "id": "EnveloppeGlobaleApprouvee",
+              "label": "Budget approuvé",
+              "apiName": "EnveloppeGlobaleApprouvee",
+              "type": "text",
+              "required": true
+            },
+            {
+              "id": "MontantApprouve",
+              "label": "Montant approuvé",
+              "apiName": "MontantApprouve",
+              "type": "number",
+              "required": true
+            }
+          ]
+        }
+      ],
+      "tabs": [
+        {
+          "id": "tab-1",
+          "title": "Informations sur la demande",
+          "sections": [
+            {
+              "id": "tab1-section-1",
+              "title": "",
+              "columns": 1,
+              "fields": [
+                {
+                  "id": "DateFacture",
+                  "label": "Date de la facture",
+                  "apiName": "DateFacture",
+                  "type": "date",
+                  "required": false,
+                  "placeholder": "Enter Date de la facture"
+                },
+                {
+                  "id": "MoisFacturation",
+                  "label": "Mois de facturation",
+                  "apiName": "MoisFacturation",
+                  "type": "choice",
+                  "required": false,
+                  "options": ["Janvier",
+					"Février",
+					"Mars",
+					"Avril",
+					"Mai",
+					"Juin",
+					"Juillet",
+					"Août",
+                    "Septembre",
+                    "Octobre",
+                    "Novembre",
+                    "Décembre"]
+                },
+                {
+                  "id": "NoFacture",
+                  "label": "No de facture",
+                  "apiName": "NoFacture",
+                  "type": "text",
+                  "required": false,
+                  "placeholder": "Enter No de facture"
+                },
+                {
+                  "id": "MontantFacture",
+                  "label": "Montant de la facture",
+                  "apiName": "MontantFacture",
+                  "type": "number",
+                  "required": false,
+                  "placeholder": "Enter MontantFacture"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tab-2",
+          "title": "Pièces jointes",
+          "sections": [
+            
+          ]
+        },
+        {
+          "id": "tab-3",
+          "title": "Versements",
+          "sections": [
+            
+          ]
+        }
+      ]
+    }
+  ]
+}
