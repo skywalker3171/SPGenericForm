@@ -42,15 +42,15 @@ A SharePoint Framework (SPFx) web part that renders dynamic-style forms with bid
 The project follows a clear separation of concerns with three main layers:
 
 ### 1. Services Layer ([`src/services/`](src/services/))
-- **[`FormParserService.ts`](src/services/FormParserService.ts)**: Parses Lightning Forms JSON and fetches SharePoint items
+- **[`FormParserService.ts`](src/services/FormParserService.ts)**: Parses generic Forms JSON and fetches SharePoint items
 - **[`FormSubmissionService.ts`](src/services/FormSubmissionService.ts)**: Handles form validation and SharePoint list submission
 
-### 2. Components Layer ([`src/webparts/lightningFormViewer/components/`](src/webparts/lightningFormViewer/components/))
-- **[`LightningFormViewer.tsx`](src/webparts/lightningFormViewer/components/LightningFormViewer/LightningFormViewer.tsx)**: Main form component with lifecycle management
-- **[`FieldRenderer.tsx`](src/webparts/lightningFormViewer/components/FieldRenderer/FieldRenderer.tsx)**: Individual field rendering by type
+### 2. Components Layer ([`src/webparts/genericFormViewer/components/`](src/webparts/genericFormViewer/components/))
+- **[`GenericFormViewer.tsx`](src/webparts/genericFormViewer/components/GenericFormViewer/GenericFormViewer.tsx)**: Main form component with lifecycle management
+- **[`FieldRenderer.tsx`](src/webparts/genericFormViewer/components/FieldRenderer/FieldRenderer.tsx)**: Individual field rendering by type
 
 ### 3. Type Definitions
-- **[`ILightningForm.ts`](src/webparts/lightningFormViewer/components/Types/ILightningForm.ts)**: TypeScript interfaces for all data structures
+- **[`IGenericForm.ts`](src/webparts/genericFormViewer/components/Types/IGenericForm.ts)**: TypeScript interfaces for all data structures
 
 ## WebPart Configuration Properties
 
@@ -59,7 +59,7 @@ Configure these properties through the SharePoint property pane:
 ### Form Configuration
 | Property | Type | Description |
 |----------|------|-------------|
-| `formJson` | string | Lightning Forms JSON definition describing form structure, pages, sections, and fields |
+| `formJson` | string | Generic Forms JSON definition describing form structure, pages, sections, and fields |
 | `readOnly` | boolean | Display form in read-only mode (view-only, no editing) |
 | `showSubmit` | boolean | Control submit button visibility |
 
