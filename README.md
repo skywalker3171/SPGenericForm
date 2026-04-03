@@ -1,4 +1,4 @@
-# SPFx Lightning Form Viewer
+# SPFx List Form
 
 ## Summary
 
