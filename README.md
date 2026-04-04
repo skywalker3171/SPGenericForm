@@ -100,7 +100,7 @@ Configure these properties through the SharePoint property pane:
 
 5. **Add the web part to the page**
    - Click the "+" icon to add a web part
-   - Search for "sp-lightning-form3"
+   - Search for "sp-generic-form3"
    - Configure the properties in the property pane
 
 ### 📦 Build for Production
@@ -133,14 +133,14 @@ Configure these properties through the SharePoint property pane:
 2. **Add to a SharePoint site**
    - Navigate to your target SharePoint site
    - Go to "Site Contents" → "Add an app"
-   - Find "sp-lightning-form-3" and click "Add"
+   - Find "sp-generic-form-3" and click "Add"
 
 3. **Add web part to a page**
    - Edit a page or create a new one
    - Click "+" to add a web part
-   - Search for "sp-lightning-form3"
+   - Search for "sp-generic-form3"
    - Configure the properties:
-     - Add your Lightning Forms JSON in `formJson`
+     - Add your generic Forms JSON in `formJson`
      - Set `targetList` to your destination list name
      - (Optional) Set `sourceList` and `itemId` to load existing data
 
@@ -172,7 +172,7 @@ gulp trust-dev-cert # Trust local SSL certificate
 SPGenericForm_Mac/
 ├── src/
 │   ├── services/                    # Business logic layer
-│   │   ├── FormParserService.ts     # Parse Lightning Forms JSON
+│   │   ├── FormParserService.ts     # Parse Generic Forms JSON
 │   │   └── FormSubmissionService.ts # Submit to SharePoint
 │   └── webparts/
 │       └── genericFormViewer/
@@ -192,7 +192,7 @@ SPGenericForm_Mac/
 
 | Version | Date | Comments |
 |---------|------|----------|
-| 1.0.0 | 2026 | Initial release with Lightning Forms support |
+| 1.0.0 | 2026 | Initial release with Generic Forms support |
 
 ## Disclaimer
 
